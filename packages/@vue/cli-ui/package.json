@@ -95,7 +95,7 @@
     "vue": "^2.6.11",
     "vue-apollo": "^3.0.3",
     "vue-color": "^2.7.1",
-    "vue-i18n": "^8.17.7",
+    "vue-i18n": "^11.4.22",
     "vue-instantsearch": "^1.5.1",
     "vue-meta": "^1.6.0",
     "vue-observe-visibility": "^0.4.6",
